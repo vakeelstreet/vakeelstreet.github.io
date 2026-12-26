@@ -1,0 +1,403 @@
+# Xitij Kaushik, Advocate
+
+Xitij Kaushik is an advocate of the High Court of Uttarakhand at Nainital, India, enrolled in 2013 with the Bar Council of Uttarakhand (UK/429/13), with 13 years at the bar. He is based in Dubai. His High Court practice is in writ, criminal, service, and land and title matters. Through Vakeel Street he drafts Indian legal documents for people living outside India. He practises Indian law only and gives no advice on UAE law.
+
+Law stated as on 27 December 2026.
+
+## Power of attorney for India, signed abroad
+
+Source: https://vakeelstreet.com/services/power-of-attorney/
+
+You can sign a power of attorney outside India and have it used there. If it will be used to register a document, section 33 of the Registration Act 1908 decides who may authenticate it. For a person who does not live in India, that means a notary public, a court, judge or magistrate, an Indian consul or vice-consul, or a representative of the Central Government. Once the paper reaches India it must be stamped, and section 18 of the Indian Stamp Act 1899 allows three months from the day it is first received there. The wording matters as much as the signature: a registering officer or a bank will read only the powers that are written down.
+
+- Registration Act 1908, s. 33(1)(c): A power of attorney from a person living outside India is recognised for registration if it is executed before, and authenticated by, a notary public, court, judge, magistrate, Indian consul or vice-consul, or a representative of the Central Government.
+- Registration Act 1908, s. 32: A document may be presented for registration by an agent who holds a power of attorney authenticated in the manner set by section 33.
+- Indian Stamp Act 1899, s. 18: An instrument executed only outside India may be stamped within three months after it is first received in India.
+- Indian Contract Act 1872, ss. 201 to 210: How an agent’s authority ends, and when the ending takes effect for the agent and for third persons.
+
+### Can I sign a power of attorney in the UAE for property in India?
+
+Yes. The UAE does not appear in the Hague Conference’s table of Apostille Convention members (table updated 30 June 2026), so the usual route is authentication by the Indian mission. The Consulate General of India in Dubai lists power of attorney among its attestation services. After that the paper is stamped in India within three months of arrival.
+
+### Does a power of attorney transfer ownership?
+
+No. It lets another person act in your name. In Suraj Lamp and Industries v. State of Haryana (2012) 1 SCC 656 the Supreme Court held that immovable property passes by a registered deed of conveyance, and that a sale agreement, power of attorney and will signed together do not amount to a sale.
+
+### General or special power of attorney: which one do I need?
+
+A special power covers one named act or property. A general power covers a range of acts. For a single sale a special power is the narrower choice: the holder’s authority is confined to that sale, and the registering officer can see exactly what was allowed.
+
+### How do I cancel a power of attorney given in India?
+
+By a written revocation served on the holder and on everyone who dealt with the holder. Under section 208 of the Indian Contract Act 1872 the ending of authority takes effect for the agent when the agent comes to know of it, and for third persons when they come to know of it. If the original was registered, register the revocation at the same office. A power given to someone who has their own interest in the property may not be revocable.
+
+## Property documents for owners living abroad
+
+Source: https://vakeelstreet.com/services/property-documents/
+
+If someone has occupied your land or house in India, the first question is when it happened. Section 6 of the Specific Relief Act 1963 lets a person who was put out of possession without consent sue to get it back without proving title, but only within six months, and not against the Government. A suit based on title is separate and is not tied to the six months. The Limitation Act 1963 generally allows twelve years for it, from the day the occupier’s possession becomes adverse to yours. So the work begins with papers: the deed, the revenue or municipal entry, and dated proof of who held the property.
+
+- Specific Relief Act 1963, s. 6: Suit to recover possession by a person dispossessed without consent. It must be brought within six months, and does not lie against the Government.
+- Specific Relief Act 1963, s. 5: Recovery of specific immovable property in the manner provided by the Code of Civil Procedure 1908.
+- Code of Civil Procedure 1908, Order XXXIX, rules 1 and 2: Temporary injunction, for example to stop construction or sale while the suit is pending.
+- Limitation Act 1963, art. 65: Twelve years for a suit for possession based on title, counted from when the defendant’s possession becomes adverse.
+
+### Someone has built on my land in India while I live abroad. What comes first?
+
+Collect the title deed, the current revenue entry and dated photographs, and fix the date on which the occupation began. If it is within six months, section 6 of the Specific Relief Act 1963 may be open to you. A written notice asking the occupier to stop and vacate records your objection from an early date, but it does not stop these periods from running.
+
+### Does a mutation entry prove that I own the land?
+
+No. Mutation is an entry in the revenue record, kept mainly so that the State knows whom to collect land revenue from. Title comes from the deed, the will or the law of succession. A wrong entry should still be corrected, because it is often the first paper another side relies on.
+
+### Can my relative in India sign the case papers for me?
+
+A holder with a properly authenticated power of attorney can sign and verify pleadings if the power says so. Evidence is different: a holder can speak only to what the holder personally knows, so facts known only to you may need your own testimony.
+
+### How much notice must I give a tenant?
+
+Where there is no contract or local usage saying otherwise, section 106 of the Transfer of Property Act 1882 asks for fifteen days’ written notice for a month-to-month tenancy, and six months for agricultural or manufacturing leases. State rent law may add its own conditions, so the State has to be checked first.
+
+## Succession and inheritance documents
+
+Source: https://vakeelstreet.com/services/succession/
+
+What an heir needs depends on what was left behind. A succession certificate, applied for under section 372 of the Indian Succession Act 1925, is for debts and securities: bank deposits, shares, bonds. It is not a title paper for land or a house. For immovable property the usual papers are the will, or proof of who the legal heirs are, followed by mutation and, where the family agrees, a registered partition or relinquishment deed. Living abroad does not by itself take away an heir’s share. Since 20 December 2025, section 213 of the Act, which made probate compulsory for certain wills, is no longer in force.
+
+- Indian Succession Act 1925, s. 372: Application to the District Judge for a certificate covering debts and securities, with the particulars the section lists.
+- Indian Succession Act 1925, s. 63: An ordinary will must be signed or marked by the maker and attested by two or more witnesses.
+- Bharatiya Sakshya Adhiniyam 2023, s. 67: A will is proved by calling at least one attesting witness, if one is alive and can be brought before the court.
+- Hindu Succession Act 1956, s. 8: Property of a Hindu man who dies without a will goes first to the heirs in Class I of the Schedule.
+- Registration Act 1908, s. 17: Deeds that create or give up a right in immovable property worth one hundred rupees or more must be registered.
+
+### Is probate still compulsory for a will in India?
+
+No. The Repealing and Amending Act 2025, assented to on 20 December 2025, omitted section 213 of the Indian Succession Act 1925. Before that, probate was needed for certain wills connected with Mumbai, Kolkata and Chennai. Probate can still be applied for, and the repeal does not disturb rights already accrued or proceedings already begun.
+
+### Does a succession certificate cover a house or land?
+
+No. It covers debts and securities such as deposits and shares. For a house or land you rely on the will or on proof of heirship, then mutation, and a registered deed if the heirs are dividing the property.
+
+### My father died without a will. Who inherits?
+
+It depends on the personal law that applied to him. For a Hindu man, section 8 of the Hindu Succession Act 1956 sends the property first to Class I heirs, who include the widow, sons, daughters and mother, taking together. Joint family property follows section 6, and agricultural land may follow State land law.
+
+### Can I give up my share from abroad?
+
+Yes, by a relinquishment deed. Because it gives up a right in immovable property it must be stamped and registered in India, so an heir living abroad normally signs through a holder whose power of attorney was authenticated under section 33 of the Registration Act 1908.
+
+## RTI applications and appeals from abroad
+
+Source: https://vakeelstreet.com/services/rti/
+
+An Indian citizen living abroad can file an RTI application. Section 3 of the Right to Information Act 2005 gives the right to citizens and does not ask where they live. The application may be in writing or electronic, and section 6 says you need not give a reason. The public information officer has thirty days to decide. If the reply is refused, evasive or never comes, a first appeal lies within thirty days to a senior officer of the same authority, and a second appeal within ninety days to the Information Commission. A good application asks for named records by date and file, because the Act gives access to records and not to opinions.
+
+- RTI Act 2005, s. 3: The right to information belongs to citizens.
+- RTI Act 2005, s. 6: Request in writing or by electronic means, in English, Hindi or the official language of the area, with the prescribed fee. No reasons are needed.
+- RTI Act 2005, s. 7(1): Decision within thirty days, or forty-eight hours where life or liberty is concerned.
+- RTI Act 2005, s. 19(1): First appeal within thirty days of the reply, or of the day it was due.
+- RTI Act 2005, s. 19(3): Second appeal within ninety days to the Central or State Information Commission.
+
+### Can an OCI card holder file an RTI application?
+
+Section 3 of the Act gives the right to citizens, and an Overseas Citizen of India is not a citizen of India despite the name. On that wording an OCI holder cannot count on a reply. A relative who is a citizen may apply for the same record in their own name.
+
+### What if there is no reply in thirty days?
+
+Silence is treated as a refusal under section 7(2). You may file a first appeal under section 19(1) within thirty days from the day the reply was due. The appellate officer can admit a late appeal if there was sufficient cause.
+
+### Can I ask who owns a piece of land?
+
+You can ask for the record: the current revenue entry, the mutation order and the papers on which it was made. Many States also publish land records online, and that search should come first. Personal information of a third party may be withheld under section 8(1)(j).
+
+### How long does the first appeal take?
+
+Section 19(6) asks the appellate officer to decide within thirty days of receiving the appeal, extendable to forty-five days in all, with reasons recorded in writing.
+
+## RERA complaints against a builder
+
+Source: https://vakeelstreet.com/services/rera/
+
+The builder has your money. RERA exists for this. If possession is not given by the date in your agreement, section 18 of the Real Estate (Regulation and Development) Act 2016 leaves the choice to you. You may withdraw and claim the money back with interest and compensation, or stay in the project and claim interest for every month of delay until possession. The complaint is made under section 31 to the authority of the State where the project stands. Living abroad does not affect the right. What carries the complaint is the agreement for sale, the promised date, and proof of each payment.
+
+- RERA 2016, s. 18(1): Refund with interest and compensation if the buyer withdraws, or interest for every month of delay if the buyer stays.
+- RERA 2016, s. 31: Any aggrieved person may complain to the authority or the adjudicating officer.
+- Consumer Protection Act 2019, ss. 34 and 35: A consumer complaint may also be filed where the complainant lives or works in India, where the other side carries on business, or where the cause of action arose.
+
+### Refund or interest: which can I claim?
+
+Either, and the choice is yours. Under section 18(1) a buyer who withdraws claims the amount paid with interest and compensation. A buyer who wants the flat claims interest for each month of delay until possession is handed over. Compensation is decided by the adjudicating officer.
+
+### Can I go to the consumer commission in place of RERA?
+
+Yes. In Imperia Structures v. Anil Patni (2020) 10 SCC 783 the Supreme Court held that RERA does not bar a consumer complaint by a flat buyer. The consumer complaint must be filed within two years of the cause of action unless the delay is excused, and a buyer for resale or a commercial purpose may not qualify.
+
+### Do I have to travel to India for the hearing?
+
+Many authorities take complaints online and hear matters by video, but practice differs from State to State. An authorised representative or counsel can appear. Check the rules of the State where the project is before planning around it.
+
+### My project was never registered with RERA. Can I still complain?
+
+Often, yes. Whether the project should have been registered is itself a question for the authority. It turns on the size of the project and whether a completion certificate had been issued when the Act came into force in that State.
+
+## Legal notices for India, sent from abroad
+
+Source: https://vakeelstreet.com/services/legal-notice/
+
+A legal notice is a dated written demand: what happened, what the law says, what you want, and by when. Some notices are compulsory. For a dishonoured cheque, section 138 of the Negotiable Instruments Act 1881 requires a written demand within thirty days of learning from the bank that the cheque was returned, and the drawer then has fifteen days to pay. Before suing the Government, section 80 of the Code of Civil Procedure 1908 generally requires two months’ notice. In many other disputes, unless a contract or a statute asks for one, a notice is a choice, but it fixes the date of your demand and often shows what the other side’s defence will be.
+
+- Negotiable Instruments Act 1881, s. 138: Written demand within thirty days of the bank’s information, then fifteen days for payment.
+- Negotiable Instruments Act 1881, s. 142: Written complaint within one month of the cause of action. The court may take a late complaint if sufficient cause is shown.
+- Code of Civil Procedure 1908, s. 80: Two months’ notice before a suit against the Government or a public officer. The court may allow an urgent suit without it.
+- Transfer of Property Act 1882, s. 106: Notice to end a lease where the contract is silent.
+
+### How many days do I have to send a cheque bounce notice?
+
+Thirty days from the day you receive the bank’s information that the cheque was returned unpaid. The drawer then has fifteen days from receiving the notice to pay. If nothing is paid, the complaint must be made within one month after that.
+
+### Can I send a legal notice to someone in India while I live abroad?
+
+Yes. Nothing requires you to be in India to make a written demand. The notice should carry your current address for the reply, and it should be sent in a way that leaves proof of delivery.
+
+### I have received a legal notice. Must I reply?
+
+A cheque notice is different: if the amount is not paid within fifteen days of receiving it, a criminal complaint can follow. For most other notices there is no direct penalty for silence, but the notice will be placed before the court later and so will the absence of a reply. A short, accurate reply that denies what is wrong and admits nothing by accident is normally the better course.
+
+### Is an email or WhatsApp notice enough?
+
+It can help prove that the other side knew. For any notice the law requires, send it by Speed Post as well, so that delivery can be shown from the postal record.
+
+## Writ petitions under Article 226
+
+Source: https://vakeelstreet.com/high-court/writ-petitions/
+
+Article 226 of the Constitution lets a High Court issue directions, orders or writs to a person or authority, including a Government, to enforce fundamental rights and for any other purpose. It is used where a public authority has acted without power, broken the rules of fair hearing, ignored what the statute requires, or refused to act. The power is discretionary. If the statute gives an effective appeal, the court will usually expect it to be used first, though that is a rule of practice with known exceptions. A petition therefore stands or falls on two things: the exact order or silence complained of, and the record that shows why it cannot stand.
+
+- Constitution, Article 226(1): Directions, orders or writs, including habeas corpus, mandamus, prohibition, quo warranto and certiorari.
+- Constitution, Article 226(2): The power may be used by the High Court within whose territory the cause of action arises, wholly or in part.
+- Constitution, Article 226(3): A party against whom an interim order was made without copies and a hearing may apply to have it vacated, and the application must be decided within two weeks.
+- Whirlpool Corporation v. Registrar of Trade Marks (1998) 8 SCC 1: An alternative remedy is no bar where a fundamental right is enforced, natural justice has been breached, the authority had no jurisdiction, or the validity of an Act is challenged.
+
+### Can I file a writ petition while living abroad?
+
+Yes, if the cause of action arose in the State, wholly or in part. The affidavit can be sworn abroad before an Indian consular officer, who has the power to administer oaths under the Diplomatic and Consular Officers (Oaths and Fees) Act 1948. A holder of a power of attorney may also be able to file, depending on the facts.
+
+### Is there a time limit for a writ petition?
+
+Article 226 fixes no period. The court can still refuse relief for unexplained delay, more so where others have acted on the order in the meantime. Every gap in the dates should be explained in the petition itself.
+
+### Can the High Court give directions about a police investigation?
+
+It can. In State of West Bengal v. Committee for Protection of Democratic Rights (2010) 3 SCC 571 a Constitution Bench held that a High Court may direct investigation by another agency, and said the power must be used sparingly. The Bharatiya Nagarik Suraksha Sanhita 2023 also provides routes through the Superintendent of Police and the Magistrate, and the court may ask whether they were tried.
+
+## Anticipatory bail in the High Court
+
+Source: https://vakeelstreet.com/high-court/anticipatory-bail/
+
+A person who has reason to believe he may be arrested for a non-bailable offence may apply to the High Court or the Court of Session under section 482 of the Bharatiya Nagarik Suraksha Sanhita 2023. If the court agrees, he is released on bail in the event of arrest. The court looks at the nature of the accusation, the role given to the applicant, his past record, and whether he will join the investigation or run from it. The conditions can include one that matters to anyone living abroad: not to leave India without the court’s permission. The person who lodged the complaint may be heard in opposition.
+
+- BNSS 2023, s. 482(1): Application to the High Court or the Court of Session by a person who has reason to believe he may be arrested for a non-bailable offence.
+- BNSS 2023, s. 482(2): Conditions may include joining the investigation, not influencing witnesses, and not leaving India without permission.
+- BNSS 2023, s. 482(4): The section does not apply to certain grave sexual offences under sections 65 and 70(2) of the Bharatiya Nyaya Sanhita 2023.
+- Srikant Upadhyay v. State of Bihar, 2024 INSC 202: Pre-arrest bail is ordinarily not available to a person against whom a non-bailable warrant or proclamation is pending. Exceptional cases remain open.
+- Sushila Aggarwal v. State (NCT of Delhi) (2020) 5 SCC 1: Anticipatory bail need not be limited to a fixed period, though the court may impose conditions.
+
+### Can I apply for anticipatory bail from outside India?
+
+Section 482 does not say that the applicant must be in India when the application is made, but courts look closely at whether he will return and join the investigation. Any order can carry a condition against leaving India without permission, so travel plans should be disclosed.
+
+### Do I have to go to the Court of Session first?
+
+Section 482 names both the High Court and the Court of Session. In practice High Courts often expect the Court of Session to be approached first unless there is a reason not to.
+
+### Can the complainant oppose anticipatory bail?
+
+Yes. In Jagjeet Singh v. Ashish Mishra (2022) 9 SCC 321 the Supreme Court recognised the victim’s right to be heard from the stage of investigation onward, including on bail.
+
+## Petitions to quash an FIR or criminal case
+
+Source: https://vakeelstreet.com/high-court/quashing-petitions/
+
+Section 528 of the Bharatiya Nagarik Suraksha Sanhita 2023 preserves the High Court’s inherent power to prevent abuse of the process of any court and to secure the ends of justice. It is the provision used to ask for an FIR, a charge sheet or a pending criminal case to be quashed. The test is narrow. The court reads the allegations as they stand and asks whether they disclose an offence. It does not weigh evidence or decide who is telling the truth, which is the work of the trial court. A petition that depends on disputed facts usually fails for that reason, and an informant opposing it will often begin there.
+
+- BNSS 2023, s. 528: Saves the inherent powers of the High Court. It took the place of section 482 of the earlier Code.
+- State of Haryana v. Bhajan Lal, 1992 Supp (1) SCC 335: Lists by way of illustration the kinds of case in which an FIR may be quashed, among them allegations that disclose no offence even if taken as true.
+- Neeharika Infrastructure v. State of Maharashtra (2021) 19 SCC 401: Quashing is the exception. Orders against arrest or coercive steps should not be passed as a routine while the petition is pending.
+- Gian Singh v. State of Punjab (2012) 10 SCC 303: Cases of a mainly civil or private character may be quashed on a genuine settlement. Serious offences may not.
+
+### Can an FIR be quashed because the dispute is really civil?
+
+Sometimes. If the allegations show only a broken contract, a criminal case may be an abuse of process. The same facts can amount to both a civil wrong and an offence, however, and the existence of a civil remedy does not by itself end the criminal case.
+
+### Will the case stop while the petition is pending?
+
+Not on its own. A stay must be asked for and reasons shown. Neeharika Infrastructure cautions against routine orders that halt an investigation or protect against coercive steps.
+
+### I lodged the FIR. Will I be heard?
+
+The informant is normally made a respondent and may file objections. If you live abroad, keep your address and counsel’s details current with the police station and the court so that notice reaches you.
+
+## Service matters of public employees
+
+Source: https://vakeelstreet.com/high-court/service-matters/
+
+A dispute about public employment turns first on which body may hear it. Employees of the State usually go to the Uttarakhand Public Services Tribunal, which works under the U.P. Public Services (Tribunal) Act 1976 as applied to Uttarakhand. Central Government employees go to the Central Administrative Tribunal under the Administrative Tribunals Act 1985. The High Court reviews what the tribunals decide, and hears directly those employees and questions that fall outside them. On the merits the usual questions are whether the rules were followed, whether the employee was heard, and whether people placed alike were treated alike.
+
+- Constitution, Articles 14 and 16: Equality before the law, and equality of opportunity in public employment.
+- Constitution, Article 311: A member of a civil service of the Union or a State may not be dismissed, removed or reduced in rank without an inquiry and a reasonable opportunity to be heard, subject to stated exceptions.
+- Administrative Tribunals Act 1985, s. 21: Application within one year of the final order, or within one year after six months have passed on an appeal or representation without a final order.
+- L. Chandra Kumar v. Union of India (1997) 3 SCC 261: Decisions of these tribunals are open to review by a Division Bench of the High Court.
+
+### Can I go straight to the High Court with a service matter?
+
+If a tribunal has jurisdiction, the High Court will usually send you there first. Petitions by employees outside the tribunal’s reach, or on a question it cannot decide, may be heard directly.
+
+### I was dismissed without an inquiry. Is that valid?
+
+For those covered by Article 311 an inquiry and a hearing are the rule. The exceptions are narrow, such as dismissal on conduct that led to a criminal conviction, or where the authority records reasons why an inquiry is not reasonably practicable.
+
+### Does repeated representation extend the time?
+
+Generally no. Time is counted from the final order, and sending the same request again does not usually restart it.
+
+## Land and title disputes in Uttarakhand
+
+Source: https://vakeelstreet.com/high-court/land-and-title/
+
+A land dispute is read backwards, from the person who claims today to the first owner on record. Each step needs a paper that could in law pass the land. Under section 54 of the Transfer of Property Act 1882, a sale of immovable property worth one hundred rupees or more is made only by a registered instrument, and an agreement to sell creates no interest in the land by itself. The revenue record is then read beside the deeds. It does not create title, but it shows who was recorded, from when, and whether the land is entered in the name of the State. Most disputes come down to one missing or defective step in that chain.
+
+- Transfer of Property Act 1882, s. 54: Sale by registered instrument. A contract for sale does not of itself create an interest in the property.
+- Registration Act 1908, s. 49: A document that had to be registered and was not cannot affect the property. It may still be received as evidence of a contract in a suit for specific performance, or of a collateral transaction.
+- Suraj Lamp and Industries v. State of Haryana (2012) 1 SCC 656: Sales through an agreement, power of attorney and will do not convey title.
+- U.P. Zamindari Abolition and Land Reforms Act 1950, ss. 229-B and 331, as applied in Uttarakhand: Suits to declare rights in agricultural holdings go to the revenue court. After a section 143 declaration that the land is used for a non-agricultural purpose, that bar is lifted for the kinds of suit the proviso covers.
+- Constitution, Article 300A: No person may be deprived of property except by authority of law.
+
+### Is an agreement to sell enough to claim the land?
+
+It gives a right to ask the court to enforce the bargain. It does not make you the owner. If the agreement is unregistered, section 49 of the Registration Act 1908 still allows it to be received as evidence of the contract in a suit for specific performance.
+
+### How do I check land in Uttarakhand before buying it from abroad?
+
+Ask for the full chain of deeds and compare it with the current khatauni, then have the originals checked at the Sub-Registrar’s office and the record room. See whether the land is recorded in the name of the State, is under litigation, or falls under any limit on who may buy it.
+
+### When does a land dispute go to the High Court?
+
+For agricultural land, a suit to declare bhumidhari rights lies in the revenue court under section 229-B of the U.P. Zamindari Abolition and Land Reforms Act 1950, and section 331 keeps such suits out of the civil court. Other questions of title are tried in the civil court. The High Court is reached by appeal or revision, or by a writ petition where an authority has acted without power or without hearing the owner.
+
+## Mining leases, royalty and State contracts
+
+Source: https://vakeelstreet.com/high-court/mining-and-state-contracts/
+
+A dispute with the State or a State corporation over a mining lease, tender or work order can reach the High Court under Article 226 even though a contract lies behind it. The court does not sit as a civil court to decide who broke the bargain. It asks whether the public body acted fairly, followed its own terms, and treated people in the same position alike, as Article 14 requires. In minor mineral cases the argument often comes down to quantity and area: what was demarcated, what could in fact be worked, and what was removed. Section 15(3) of the Mines and Minerals (Development and Regulation) Act 1957 speaks of royalty or dead rent, whichever is more, on minor minerals removed or consumed.
+
+- MMDR Act 1957, s. 15(1): State Governments make the rules for quarry leases, mining leases and other concessions for minor minerals.
+- MMDR Act 1957, s. 15(3): The holder pays royalty or dead rent, whichever is more, for minor minerals removed or consumed, at the rate prescribed.
+- ABL International v. Export Credit Guarantee Corporation (2004) 3 SCC 553: A writ petition may lie against an instrumentality of the State in a contractual matter, and a disputed fact does not by itself shut it out.
+- Mineral Area Development Authority v. Steel Authority of India, 2024 INSC 554: A nine-judge Bench held by majority that royalty is not a tax.
+
+### Can I challenge a royalty demand by a writ petition?
+
+Yes, where the demand has no basis in the rules or ignores the record. If the rules provide an appeal, the court will ask why it was not used. A petition is stronger when the quantity can be shown from the department’s own reports.
+
+### The demarcated area turned out smaller than the lease. What follows?
+
+The first papers are a request for fresh demarcation and a written objection, made as soon as the gap is known. Whether the quantity and royalty must be reduced depends on the lease terms and the rules, and on proof that the remaining area could not be worked.
+
+### Others were given an extension and I was not. Is that a ground?
+
+It can be, under Article 14, if they stood in the same position on the facts that matter. Annex their orders and show the likeness point by point. An order wrongly made in someone else’s favour does not create a right to the same mistake.
+
+## Probate of an Indian will is no longer compulsory
+
+Source: https://vakeelstreet.com/briefs/probate-no-longer-compulsory/
+
+Until December 2025, some wills could not be relied on in court until a judge had granted probate. That rule is gone. This brief sets out what was removed, what was left in place, and what an heir living abroad should keep ready.
+
+What the old rule said
+
+Section 213 of the Indian Succession Act 1925 stopped an executor or legatee from establishing a right under a will in court unless probate, or letters of administration with the will annexed, had been granted. It did not cover every will in India. For Hindus, Buddhists, Sikhs, Jains and Parsis it mattered mainly for wills connected with the old presidency towns, now Mumbai, Kolkata and Chennai. Wills made by Muslims and Indian Christians were outside it.
+
+What changed
+
+The Repealing and Amending Act 2025 received assent on 20 December 2025. Among other changes it omitted section 213 altogether. Probate is therefore no longer a condition for relying on a will in those cities. Rights that had already accrued, and proceedings already pending or finished, are saved.
+
+What did not change
+
+The rest of the Act stands. Probate and letters of administration can still be applied for, and a succession certificate under section 372 is still the paper a bank or company may ask for when debts and securities are involved. The formalities of a will are the same: under section 63 it needs the maker’s signature or mark and at least two attesting witnesses. If the will has to be proved in court, section 67 of the Bharatiya Sakshya Adhiniyam 2023 still calls for at least one attesting witness, if one is alive and able to give evidence.
+
+What an heir abroad should keep
+
+The original will, or a certified copy if it was registered.
+
+The names and current addresses of both attesting witnesses. This matters more now that fewer wills will pass through probate.
+
+The death certificate and a family tree showing every legal heir.
+
+The title papers of each property named in the will.
+
+Where doubt remains
+
+The amending Act does not say how a buyer, a housing society or a bank should satisfy itself that an unprobated will is genuine. Some may go on asking for probate, or for no-objection letters from the other heirs. Where a property is valuable or a family is divided, applying for probate may still be the safer course.
+
+## Signing a power of attorney in the UAE for use in India
+
+Source: https://vakeelstreet.com/briefs/power-of-attorney-signed-in-the-uae/
+
+An apostille is the usual way to send a paper between countries that accept it. From the UAE to India it is not the route. This brief explains why, and which two provisions decide whether an Indian registering officer will accept the paper.
+
+Why not an apostille
+
+An apostille works only between countries that have joined the Hague Apostille Convention of 1961. India joined, and the Convention has been in force for it since 14 July 2005. The UAE does not appear in the Hague Conference’s status table, last updated on 30 June 2026. For a paper signed in Dubai the usual route is therefore authentication by the Indian mission.
+
+Who may authenticate it
+
+Section 33(1)(c) of the Registration Act 1908 lists the authorities for a person who does not live in India: a notary public, any court, judge or magistrate, an Indian consul or vice-consul, or a representative of the Central Government. The power must be both executed before that authority and authenticated by it. A paper signed at home and stamped later does not meet those words.
+
+The Consulate General of India in Dubai lists power of attorney among its attestation services and takes bookings online. Check its current list of documents and witnesses before you go.
+
+The three months
+
+Section 18 of the Indian Stamp Act 1899 lets an instrument executed only outside India be stamped within three months after it is first received in India. Keep the courier record, because it proves the day of receipt. The amount of duty depends on the State and on the powers given. The date calculator works out the last day.
+
+What the text should contain
+
+Full names, parentage, passport details and addresses of both persons.
+
+The property described as it is in the title deed.
+
+Each act allowed, stated separately: to sign, to present for registration, to receive money, to appear before an office.
+
+Whether the holder may appoint someone else.
+
+The term, or the event that ends the power.
+
+What it cannot do
+
+A power of attorney does not transfer ownership. In Suraj Lamp and Industries v. State of Haryana (2012) 1 SCC 656 the Supreme Court held that immovable property passes by a registered deed of conveyance.
+
+## Anticipatory bail after a warrant or proclamation
+
+Source: https://vakeelstreet.com/briefs/anticipatory-bail-after-a-proclamation/
+
+A pending application for anticipatory bail does not hold back a warrant. The Supreme Court’s decision in Srikant Upadhyay v. State of Bihar, 2024 INSC 202, sets out what happens when a person waits, stays away, and is then proclaimed.
+
+What happened
+
+The accused did not appear before the trial court. Summons, a bailable warrant, a non-bailable warrant and then a proclamation followed. They relied on an application for anticipatory bail that was already on file.
+
+What the court held
+
+On 14 March 2024 the Supreme Court dismissed the appeal. Filing an application is not protection. Unless a court has passed an interim order, the trial court may go on to issue warrants and a proclamation. A person against whom a non-bailable warrant or proclamation is pending is ordinarily not entitled to pre-arrest bail. The court followed its earlier decisions in Lavesh v. State (NCT of Delhi) (2012) 8 SCC 730, State of Madhya Pradesh v. Pradeep Sharma (2014) 2 SCC 171 and Prem Shankar Prasad v. State of Bihar (2022) 14 SCC 516.
+
+What stays open
+
+The court left room for pre-arrest bail in extreme and exceptional cases, in the interest of justice. The circumstances in which the proclamation came to be issued therefore still matter: whether summons was in fact served, and whether the person knew.
+
+The provisions today
+
+The decision was given under the Code of Criminal Procedure 1973. The same subjects are now covered by section 482 of the Bharatiya Nagarik Suraksha Sanhita 2023, for anticipatory bail, and section 84, for proclamation of a person who absconds.
+
+For a person living abroad
+
+Absence from India can look like absconding when no one has explained it to the court. A notice or summons sent to an old address in India should be answered through counsel at the first chance, with the present address and proof of when the person left.
+
