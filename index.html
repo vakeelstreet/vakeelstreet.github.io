@@ -2,572 +2,71 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Vakeel Street — Legal Documents for Indians Abroad</title>
-<meta name="description" content="India-side property documentation drafted to High Court standard. Advocate with High Court Uttarakhand standing, based in Dubai. 48-hour delivery.">
-<link rel="canonical" href="https://vakeelstreet.com/" />
-<link rel="icon" type="image/x-icon" href="/favicon.ico">
-<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
-<link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
-<link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png"> 
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Lora:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
-<style>
-:root{
-  --paper:      #EDE8DC;
-  --paper-lift: #F3EFE5;
-  --ink-deep:   #1A1008;
-  --ink-body:   #46342355;
-  --ink-body-solid: #463423;
-  --ink-soft:   #6E5C48;
-  --cloth:      #5C4A35;
-  --rust:       #8B4513;
-  --rust-deep:  #74380F;
-  --hairline:   rgba(44,26,14,.18);
-  --serif-display:'Cormorant Garamond', Georgia, serif;
-  --serif-body:'Lora', Georgia, serif;
-}
-*{margin:0;padding:0;box-sizing:border-box}
-html{scroll-behavior:smooth}
-body{
-  font-family:var(--serif-body);
-  background:var(--paper);
-  color:var(--ink-body-solid);
-  font-size:17px;
-  line-height:1.78;
-  letter-spacing:.01em;
-  -webkit-font-smoothing:antialiased;
-  overflow-x:hidden;
-}
-.paper-layer{
-  position:fixed;inset:-15%;width:130%;height:130%;
-  object-fit:cover;z-index:0;pointer-events:none;opacity:.5;
-}
-.page{position:relative;z-index:1}
-h1,h2,h3{font-family:var(--serif-display);color:var(--ink-deep);font-weight:600;line-height:1.12}
-.smallcaps{
-  font-family:var(--serif-body);
-  text-transform:uppercase;letter-spacing:.22em;
-  font-size:.72rem;color:var(--ink-soft);font-weight:500;
-}
-.wrap{max-width:1080px;margin:0 auto;padding:0 24px}
-section{position:relative}
-header{
-  position:sticky;top:0;z-index:50;
-  background:color-mix(in srgb, var(--paper) 88%, transparent);
-  backdrop-filter:blur(8px);
-  border-bottom:1px solid var(--hairline);
-}
-.nav{display:flex;align-items:center;justify-content:space-between;padding:18px 24px;max-width:1080px;margin:0 auto}
-.wordmark{font-family:var(--serif-display);font-weight:700;font-size:1.25rem;color:var(--ink-deep);text-decoration:none;letter-spacing:.02em}
-.nav-links{display:flex;gap:28px}
-.nav-links a{
-  color:var(--ink-soft);text-decoration:none;font-size:.85rem;
-  text-transform:uppercase;letter-spacing:.14em;position:relative;
-}
-.nav-links a::after{
-  content:'';position:absolute;left:0;bottom:-4px;height:1.5px;width:100%;
-  background:var(--rust);transform:scaleX(0);transform-origin:left;
-  transition:transform .35s cubic-bezier(.25,.8,.25,1);
-}
-.nav-links a:hover::after,.nav-links a:focus-visible::after{transform:scaleX(1)}
-.nav-links a:hover{color:var(--ink-deep)}
-.hero{padding:72px 0 88px;min-height:78vh;display:flex;align-items:center}
-.hero-grid{display:grid;grid-template-columns:1.35fr .85fr;gap:56px;align-items:center;width:100%}
-.hero h1{
-  font-size:clamp(2.6rem,5.6vw,4.4rem);
-  font-weight:600;letter-spacing:-.01em;margin:26px 0 0;
-}
-.hero h1 em{font-style:italic;font-weight:500}
-.hero-line{display:block;opacity:0;transform:translateY(26px)}
-.inkstroke{display:block;width:min(340px,72%);height:26px;overflow:visible}
-.inkstroke path{
-  fill:none;stroke:var(--rust);stroke-width:3.4;stroke-linecap:round;
-  stroke-dasharray:520;stroke-dashoffset:520;
-}
-.hero-sub{
-  margin-top:26px;font-size:1.16rem;line-height:1.8;max-width:34rem;
-  opacity:0;transform:translateY(20px);
-}
-.hero-name{margin-top:22px;opacity:0;transform:translateY(16px)}
-.hero-creds{margin-top:6px;opacity:0;transform:translateY(16px)}
-.hero-ctas{display:flex;gap:16px;margin-top:34px;flex-wrap:wrap;opacity:0;transform:translateY(16px)}
-.btn{
-  display:inline-block;text-decoration:none;font-family:var(--serif-body);
-  font-size:.92rem;letter-spacing:.06em;padding:15px 30px;border-radius:2px;
-  transition:transform .25s ease, box-shadow .25s ease, background .25s ease;
-}
-.btn-rust{background:var(--rust);color:#F7F2E7;box-shadow:0 1px 0 rgba(26,16,8,.25)}
-.btn-rust:hover,.btn-rust:focus-visible{background:var(--rust-deep);transform:translateY(-3px);box-shadow:0 8px 18px -8px rgba(116,56,15,.55)}
-.btn-rust:active{transform:translateY(0) scale(.985)}
-.btn-ghost{color:var(--ink-deep);border:1px solid var(--hairline)}
-.btn-ghost:hover,.btn-ghost:focus-visible{border-color:var(--rust);color:var(--rust);transform:translateY(-3px)}
-a:focus-visible,.btn:focus-visible{outline:2px solid var(--rust);outline-offset:3px}
-.loaded .inkstroke path{animation:draw 1.4s cubic-bezier(.6,.05,.3,.95) .15s forwards}
-.loaded .hero-line{animation:rise .8s cubic-bezier(.2,.7,.2,1) forwards}
-.loaded .hero-line:nth-child(1){animation-delay:1.15s}
-.loaded .hero-line:nth-child(2){animation-delay:1.32s}
-.loaded .hero-line:nth-child(3){animation-delay:1.49s}
-.loaded .hero-sub{animation:rise .8s cubic-bezier(.2,.7,.2,1) 1.85s forwards}
-.loaded .hero-name{animation:rise .8s cubic-bezier(.2,.7,.2,1) 2.0s forwards}
-.loaded .hero-creds{animation:rise .8s cubic-bezier(.2,.7,.2,1) 2.1s forwards}
-.loaded .hero-ctas{animation:rise .8s cubic-bezier(.2,.7,.2,1) 2.2s forwards}
-@keyframes draw{to{stroke-dashoffset:0}}
-@keyframes rise{to{opacity:1;transform:translateY(0)}}
-.portrait{
-  aspect-ratio:4/5;background:var(--paper-lift);
-  border:1px solid var(--hairline);border-radius:2px;overflow:hidden;
-  display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;
-  box-shadow:14px 14px 0 -6px rgba(92,74,53,.14);
-  opacity:0;transform:translateY(20px);
-}
-.loaded .portrait{animation:rise 1s cubic-bezier(.2,.7,.2,1) 1.6s forwards}
-.portrait span{color:var(--ink-soft);font-style:italic;font-size:.95rem}
-.reveal{opacity:0;transform:translateY(28px);transition:opacity .8s cubic-bezier(.2,.7,.2,1), transform .8s cubic-bezier(.2,.7,.2,1)}
-.reveal.inked{opacity:1;transform:translateY(0)}
-.underline-draw{display:block;width:120px;height:10px;margin-top:14px}
-.underline-draw path{fill:none;stroke:var(--rust);stroke-width:2.6;stroke-linecap:round;stroke-dasharray:140;stroke-dashoffset:140;transition:stroke-dashoffset 1s cubic-bezier(.6,.05,.3,.95) .2s}
-.inked .underline-draw path{stroke-dashoffset:0}
-.monologue{padding:96px 0;text-align:center}
-.monologue blockquote{
-  font-family:var(--serif-display);font-style:italic;font-weight:500;
-  font-size:clamp(1.5rem,3.2vw,2.2rem);line-height:1.45;color:var(--cloth);
-  max-width:46rem;margin:0 auto;
-}
-.monologue p{margin-top:26px;font-size:1.1rem;color:var(--ink-deep)}
-.monologue .note{margin-top:18px;font-size:.8rem;color:var(--ink-soft);font-style:italic}
-.steps{padding:88px 0 100px;border-top:1px solid var(--hairline)}
-.steps-head{max-width:40rem}
-.steps h2{font-size:clamp(2rem,4vw,3rem);margin-top:14px}
-.step{
-  display:grid;grid-template-columns:120px 1fr;gap:32px;
-  padding:54px 0;border-bottom:1px solid var(--hairline);align-items:start;
-}
-.step:last-child{border-bottom:none}
-.step-no{
-  font-family:var(--serif-display);font-size:4.4rem;font-weight:500;
-  color:var(--rust);line-height:1;opacity:.92;
-}
-.step h3{font-size:1.55rem;margin-bottom:12px}
-.step p{max-width:38rem}
-.step .step-no{opacity:0;transform:translateX(-18px) scale(1.12);transition:opacity .7s ease,transform .7s cubic-bezier(.2,.7,.2,1)}
-.step .step-body{opacity:0;transform:translateY(22px);transition:opacity .8s ease .25s,transform .8s cubic-bezier(.2,.7,.2,1) .25s}
-.step.inked .step-no{opacity:.92;transform:translateX(0) scale(1)}
-.step.inked .step-body{opacity:1;transform:none}
-.pricing{padding:88px 0 100px;border-top:1px solid var(--hairline)}
-.pricing h2{font-size:clamp(2rem,4vw,3rem);margin-top:14px}
-.pricing .intro{margin-top:18px;max-width:36rem}
-.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:26px;margin-top:54px}
-.card{
-  background:var(--paper-lift);border:1px solid var(--hairline);border-radius:2px;
-  padding:34px 28px;position:relative;
-  transition:transform .3s cubic-bezier(.2,.7,.2,1), box-shadow .3s ease, border-color .3s ease;
-}
-.card:hover{transform:translateY(-6px);box-shadow:0 18px 30px -18px rgba(44,26,14,.35);border-color:rgba(139,69,19,.45)}
-.card .badge{
-  position:absolute;top:-12px;left:28px;background:var(--rust);color:#F7F2E7;
-  font-size:.68rem;text-transform:uppercase;letter-spacing:.18em;padding:5px 12px;border-radius:2px;
-}
-.price{font-family:var(--serif-display);font-size:2.6rem;font-weight:600;color:var(--ink-deep)}
-.price s{font-size:1.3rem;color:#A14A3A;font-weight:400;margin-left:10px;text-decoration-thickness:2px}
-.card h3{font-size:1.2rem;margin:10px 0 12px}
-.card p{font-size:.97rem;line-height:1.7}
-.proofstrip{padding:80px 0;border-top:1px solid var(--hairline)}
-.proofstrip .row{display:flex;align-items:flex-end;justify-content:space-between;gap:24px;flex-wrap:wrap}
-.proofstrip h2{font-size:clamp(1.8rem,3.4vw,2.6rem);margin-top:14px}
-.proofstrip a.more{color:var(--rust);text-decoration:none;font-size:.9rem;letter-spacing:.1em;text-transform:uppercase;border-bottom:1.5px solid transparent;transition:border-color .3s}
-.proofstrip a.more:hover{border-color:var(--rust)}
-.closing{padding:110px 0 90px;text-align:center;border-top:1px solid var(--hairline)}
-.closing h2{font-size:clamp(1.9rem,3.6vw,2.8rem);max-width:34rem;margin:0 auto}
-.sig{width:240px;height:90px;margin:44px auto 0;display:block}
-.sig path{fill:none;stroke:var(--ink-deep);stroke-width:2.2;stroke-linecap:round;stroke-dasharray:900;stroke-dashoffset:900;transition:stroke-dashoffset 2.2s cubic-bezier(.5,.05,.3,.95) .3s}
-.inked .sig path{stroke-dashoffset:0}
-.sig-caption{margin-top:6px}
-.sig-note{font-size:.74rem;color:var(--ink-soft);font-style:italic;margin-top:10px}
-.sig-img{
-  width:240px;height:auto;margin:44px auto 0;display:block;
-  clip-path:inset(0 100% 0 0);
-}
-.inked .sig-img{
-  animation:signwrite 1.8s cubic-bezier(.5,.05,.3,.95) .3s forwards;
-}
-@keyframes signwrite{
-  to{clip-path:inset(0 0 0 0)}
-}
-footer{background:var(--cloth);color:#E9E1D2;padding:54px 0}
-footer .wrap{display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap;align-items:center}
-footer .fname{font-family:var(--serif-display);font-size:1.2rem;color:#F3EDE0}
-footer .fmeta{font-size:.8rem;letter-spacing:.14em;text-transform:uppercase;color:#CBBFA9;margin-top:6px}
-footer nav{display:flex;gap:22px;flex-wrap:wrap}
-footer a{color:#E9E1D2;text-decoration:none;font-size:.88rem;position:relative}
-footer a::after{
-  content:'';position:absolute;left:0;bottom:-3px;height:1px;width:100%;
-  background:#E9E1D2;transform:scaleX(0);transform-origin:left;
-  transition:transform .35s cubic-bezier(.25,.8,.25,1);
-}
-footer a:hover::after,footer a:focus-visible::after{transform:scaleX(1)}
-footer .credit{width:100%;margin-top:30px;font-size:.7rem;color:#B5A88F;letter-spacing:.06em}
-@media (max-width:880px){
-  .hero{padding:40px 0 48px;min-height:auto}
-  .hero-grid{grid-template-columns:1fr;gap:32px}
-  .portrait{max-width:280px;margin:0 auto}
-  .cards{grid-template-columns:1fr;gap:30px}
-  .step{grid-template-columns:56px 1fr;gap:18px;padding:36px 0}
-  .step-no{font-size:clamp(2rem,7vw,2.8rem)}
-  body{font-size:16.5px}
-  .nav-links{gap:18px}
-  .nav-links a{font-size:.74rem}
-  .hero-name{margin-top:16px}
-  .hero-creds{margin-top:4px}
-  .hero-ctas{margin-top:22px;gap:12px}
-}
-@media (max-width:480px){
-  .nav-links a:nth-child(2){display:none}
-  .hero-ctas .btn{width:100%;text-align:center}
-  .hero{padding:28px 0 36px}
-  .hero h1{font-size:clamp(2.1rem,8vw,2.6rem)}
-  .hero-sub{margin-top:16px;font-size:1.05rem}
-  .portrait{max-width:240px}
-}
-@media (prefers-reduced-motion: reduce){
-  html{scroll-behavior:auto}
-  .hero-line,.hero-sub,.hero-name,.hero-creds,.hero-ctas,.portrait,.reveal,.step .step-no,.step .step-body{
-    opacity:1 !important;transform:none !important;animation:none !important;transition:none !important;
-  }
-  .inkstroke path,.underline-draw path,.sig path{stroke-dashoffset:0 !important;animation:none !important;transition:none !important}
-  .sig-img{clip-path:none !important;animation:none !important}
-  .btn,.card{transition:none}
-}
-</style>
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-9VRQ977528"></script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-  gtag('config', 'G-9VRQ977528');
-</script>
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@graph": [
-    {
-      "@type": "Person",
-      "@id": "https://vakeelstreet.com/#xitij-kaushik",
-      "name": "Xitij Kaushik",
-      "jobTitle": "Advocate",
-      "description": "Enrolled advocate at the High Court of Uttarakhand, India (Enrollment No. UK/429/13), based in Dubai. Drafts Indian legal documents personally for NRIs — complaints, writs, RTIs, POAs, contracts, and representations — without requiring the client to travel or visit any office.",
-      "knowsAbout": [
-        "Indian property law",
-        "Power of Attorney drafting for NRIs",
-        "Consumer complaints India",
-        "RTI applications India",
-        "Writ petitions High Court",
-        "Legal documents for Non-Resident Indians",
-        "NRI legal advisory",
-        "Complaint drafting against government authorities",
-        "Passport and RPO matters India",
-        "Inheritance and succession documents India"
-      ],
-      "hasCredential": {
-        "@type": "EducationalOccupationalCredential",
-        "credentialCategory": "Enrollment",
-        "name": "Advocate Enrollment",
-        "recognizedBy": {
-          "@type": "Organization",
-          "name": "High Court of Uttarakhand"
-        },
-        "identifier": "UK/429/13"
-      },
-      "workLocation": {
-        "@type": "Place",
-        "name": "Dubai, United Arab Emirates"
-      },
-      "worksFor": {
-        "@id": "https://vakeelstreet.com/#vakeel-street"
-      },
-      "email": "vakeelstreet@gmail.com",
-      "url": "https://vakeelstreet.com"
-    },
-    {
-      "@type": "LegalService",
-      "@id": "https://vakeelstreet.com/#vakeel-street",
-      "name": "Vakeel Street",
-      "url": "https://vakeelstreet.com",
-      "logo": "https://vakeelstreet.com/paper-web.jpg",
-      "description": "Indian legal document drafting and advisory service for Non-Resident Indians worldwide. Documents drafted personally by an enrolled Indian High Court advocate based in Dubai. No office visit required. Services include complaint drafting, writ petitions, RTI applications, Power of Attorney, contracts, legal representations, and strategic briefs for Indian courts and authorities.",
-      "founder": {
-        "@id": "https://vakeelstreet.com/#xitij-kaushik"
-      },
-      "areaServed": {
-        "@type": "AdministrativeArea",
-        "name": "Worldwide — serving Non-Resident Indians in all countries for matters in all Indian states"
-      },
-      "serviceType": [
-        "Legal document drafting",
-        "Complaint drafting",
-        "Writ petition drafting",
-        "RTI application drafting",
-        "Power of Attorney drafting",
-        "Contract drafting",
-        "Legal advisory for NRIs",
-        "Property documentation for NRIs",
-        "Consumer complaint drafting",
-        "Government authority representations"
-      ],
-      "availableChannel": {
-        "@type": "ServiceChannel",
-        "serviceUrl": "https://vakeelstreet.com",
-        "serviceType": "Email",
-        "availableLanguage": ["English", "Hindi"]
-      },
-      "email": "vakeelstreet@gmail.com",
-      "sameAs": [
-        "https://medium.com/@vakeelstreet"
-      ]
-    },
-    {
-      "@type": "WebSite",
-      "@id": "https://vakeelstreet.com/#website",
-      "name": "Vakeel Street",
-      "url": "https://vakeelstreet.com",
-      "description": "Legal document drafting for Non-Resident Indians. High Court standard. Drafted personally by an enrolled advocate in Dubai.",
-      "publisher": {
-        "@id": "https://vakeelstreet.com/#vakeel-street"
-      },
-      "inLanguage": "en"
-    },
-    {
-      "@type": "FAQPage",
-      "@id": "https://vakeelstreet.com/#faq",
-      "mainEntity": [
-        {
-          "@type": "Question",
-          "name": "Can an NRI get Indian legal documents drafted without visiting India?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Yes. Vakeel Street drafts all documents remotely. You share your situation and existing documents by email. Xitij Kaushik, an enrolled Indian High Court advocate based in Dubai, drafts the document personally and delivers it within 48 hours. No office visit, no travel to India required."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "What types of legal documents can NRIs get drafted from abroad?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Vakeel Street drafts complaints (consumer, criminal, civil), writ petitions, RTI applications, Powers of Attorney, property-related documents, legal representations to government authorities, contracts, and strategic briefs for Indian courts. The drafting covers matters across all Indian states."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "How does an NRI file a complaint against a government authority in India from abroad?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "An NRI can have a complaint drafted to the relevant authority — whether an IG, RPO, District Magistrate, or consumer forum — by a qualified Indian advocate, then have it filed through a Power of Attorney holder, an affected relative, or any authorised party in India. Vakeel Street handles the drafting to High Court standard. The document is designed to be filed without further briefing."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "How does an NRI send a Power of Attorney from abroad for property in India?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "An NRI can execute a Power of Attorney from abroad by having it drafted by an Indian advocate, then signing it before the Indian Consulate or a Notary Public in their country of residence (with apostille if required under the Hague Convention). The document is then sent to India for registration. Vakeel Street drafts the POA to the precision required for property transactions, court filings, or administrative matters in any Indian state."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Can an NRI file an RTI application from abroad?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Yes. An NRI can file an RTI application in India from abroad. The application must be addressed to the correct Public Information Officer, cover the right department, and be precise enough to compel a substantive response. Vakeel Street drafts RTI applications to High Court standard, covering all Indian states and central government authorities."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Who drafts the documents at Vakeel Street?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Every document is drafted personally by Xitij Kaushik, an advocate enrolled at the High Court of Uttarakhand (Enrollment No. UK/429/13), based in Dubai. There is no junior, no outsourcing, no template. Xitij reads your situation, responds to your query, and drafts the document himself."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "How long does it take to get a legal document drafted for India?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Vakeel Street delivers drafted documents within 48 hours of receiving your brief and supporting documents."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Can an NRI in Dubai or the UAE get Indian legal documents drafted?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Yes. Vakeel Street is run by an advocate based in Dubai, making it particularly accessible for NRIs in the UAE and the Gulf region. The service covers all NRIs worldwide — the advocate and client communicate by email, with no office visit required."
-          }
-        }
-      ]
-    }
-  ]
-}
-</script>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://www.googletagmanager.com; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: https://*.google-analytics.com https://www.googletagmanager.com; connect-src 'self' https://*.google-analytics.com https://*.analytics.google.com https://www.googletagmanager.com; font-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'">
+<title>Xitij Kaushik, High Court lawyer in Nainital, Uttarakhand</title>
+<meta name="description" content="Xitij Kaushik is a lawyer practising before the High Court of Uttarakhand at Nainital: writ, bail, quashing, service and land matters, and Indian legal documents for people living abroad.">
+<meta name="author" content="Xitij Kaushik">
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta name="theme-color" content="#756b5e">
+<link rel="canonical" href="https://vakeelstreet.com/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Xitij Kaushik, Advocate">
+<meta property="og:title" content="Xitij Kaushik, High Court lawyer in Nainital, Uttarakhand">
+<meta property="og:description" content="Xitij Kaushik is a lawyer practising before the High Court of Uttarakhand at Nainital: writ, bail, quashing, service and land matters, and Indian legal documents for people living abroad.">
+<meta property="og:url" content="https://vakeelstreet.com/">
+<meta property="og:image" content="https://vakeelstreet.com/assets/og/home.jpg">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/favicon.ico" sizes="any"><link rel="icon" type="image/svg+xml" href="/favicon.svg"><link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="preload" href="/assets/fonts/antic-didone.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/site.css">
+<script src="/assets/go.js"></script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Person","@id":"https://vakeelstreet.com/#xitij-kaushik","name":"Xitij Kaushik","alternateName":["Xitij Kaushiik","Advocate Xitij Kaushik"],"givenName":"Xitij","familyName":"Kaushik","jobTitle":"Advocate","url":"https://vakeelstreet.com/about/","image":{"@type":"ImageObject","url":"https://vakeelstreet.com/portrait.jpg","width":1080,"height":1350},"description":"Lawyer practising before the High Court of Uttarakhand at Nainital, enrolled in 2013. Practises at Nainital, with offices in Dubai, and travels across borders for cases.","knowsLanguage":["en","hi"],"email":"vakeelstreet@gmail.com","telephone":["+919412998272","+971557353709"],"sameAs":["https://www.linkedin.com/in/xitij-kaushik","https://www.quora.com/profile/Xitij-Kaushiik","https://vakeelstreet.medium.com"],"alumniOf":{"@type":"CollegeOrUniversity","name":"Hemwati Nandan Bahuguna Garhwal University"},"memberOf":[{"@type":"Organization","name":"Bar Council of Uttarakhand"},{"@type":"Organization","name":"High Court Bar Association, Uttarakhand, Nainital"}],"workLocation":[{"@type":"Place","name":"Chamber, Nainital","address":{"@type":"PostalAddress","streetAddress":"Chamber No. 62, New Lawyers Chambers, High Court of Uttarakhand Compound","addressLocality":"Nainital","addressRegion":"Uttarakhand","addressCountry":"IN"}},{"@type":"Place","name":"Base office, Dehradun","address":{"@type":"PostalAddress","streetAddress":"155 Kishan Nagar Chowk","addressLocality":"Dehradun","addressRegion":"Uttarakhand","addressCountry":"IN"}}],"knowsAbout":["Writ petitions","Criminal law, India","Service law, India","Land and title, Uttarakhand","Power of attorney, India","Property documents, India","Succession and inheritance, India","RTI applications, India","RERA complaints, India","Legal notices, India"]},{"@type":"LegalService","@id":"https://vakeelstreet.com/#practice","name":"Xitij Kaushik, Advocate","url":"https://vakeelstreet.com/","image":"https://vakeelstreet.com/portrait.jpg","founder":{"@id":"https://vakeelstreet.com/#xitij-kaushik"},"telephone":"+919412998272","email":"vakeelstreet@gmail.com","address":[{"@type":"PostalAddress","streetAddress":"Chamber No. 62, New Lawyers Chambers, High Court of Uttarakhand Compound","addressLocality":"Nainital","addressRegion":"Uttarakhand","addressCountry":"IN"},{"@type":"PostalAddress","streetAddress":"155 Kishan Nagar Chowk","addressLocality":"Dehradun","addressRegion":"Uttarakhand","addressCountry":"IN"}],"areaServed":{"@type":"State","name":"Uttarakhand"}},{"@type":"WebSite","@id":"https://vakeelstreet.com/#website","name":"Vakeel Street","url":"https://vakeelstreet.com/","inLanguage":"en","publisher":{"@id":"https://vakeelstreet.com/#xitij-kaushik"}},{"@type":"WebPage","@id":"https://vakeelstreet.com/#page","url":"https://vakeelstreet.com/","name":"Xitij Kaushik, Advocate","about":{"@id":"https://vakeelstreet.com/#xitij-kaushik"},"isPartOf":{"@id":"https://vakeelstreet.com/#website"}}]}</script>
+<script src="/assets/site.js" defer></script>
 </head>
-<body>
-<img class="paper-layer" alt="" aria-hidden="true" src="paper-web.jpg">
-<div class="page">
-<header>
-  <div class="nav">
-    <a class="wordmark" href="#">Vakeel Street</a>
-    <nav class="nav-links">
-      <a href="#how">How it works</a>
-      <a href="#pricing">Services</a>
-      <a href="proof.html">Proof of work</a>
-      <a href="#contact">Contact</a>
-    </nav>
-  </div>
-</header>
+<body class="" data-page="home">
+<a class="skip" href="#top">Skip to the page</a>
+<header lang="en"><a class="id" href="#top" aria-label="Xitij Kaushik, advocate, High Court of Uttarakhand"><span>Advocate, High Court of Uttarakhand</span><b>Xitij Kaushik</b></a>
+<nav aria-label="Main"><a href="/high-court/">Practice</a><a href="/services/">Documents</a><a href="/briefs/">Guides</a><a href="/about/">About</a><a href="/contact/">Contact</a></nav><a class="num" href="tel:+919412998272">+91 94129 98272</a>
+<details class="menu"><summary>Menu</summary><nav aria-label="Main menu"><a href="/high-court/">Practice</a><a href="/services/">Documents</a><a href="/briefs/">Guides</a><a href="/about/">About</a><a href="/contact/">Contact</a></nav></details></header>
+<main id="top">
+<section class="hero"><div class="stage">
+<div class="layer dark"><picture><source media="(max-width:800px),(max-aspect-ratio:4/3)" srcset="/assets/hero-b-tall.webp"><img class="lead" src="/assets/hero-b.webp" alt="Portrait of Xitij Kaushik"></picture><h1 class="big"><span>Xitij</span> <span>Kaushik</span></h1><p class="say">In my fourteenth year at the bar of the High Court of Uttarakhand, in writ, criminal, service and land matters.</p></div>
+<div class="layer white" aria-hidden="true"><div class="big"><span>Xitij</span> <span>Kaushik</span></div><p class="say">In my fourteenth year at the bar of the High Court of Uttarakhand, in writ, criminal, service and land matters.</p>
+<ul class="cities"><li><b>Nainital</b><span>Chamber at the High Court</span></li><li><b>Dehradun</b><span>Base office</span></li><li><b>Dubai</b><span>Office</span></li></ul></div>
+</div></section>
 
-<section class="hero">
-  <div class="wrap hero-grid">
-    <div>
-      <svg class="inkstroke" viewBox="0 0 340 26" aria-hidden="true">
-        <path d="M4 16 C 60 6, 120 22, 178 13 S 290 8, 336 15"/>
-      </svg>
-      <h1>
-        <span class="hero-line">The distance between you and India</span>
-        <span class="hero-line">is not the problem.</span>
-        <span class="hero-line"><em>The document is.</em></span>
-      </h1>
-      <p class="hero-sub">You don't need to know the law. You need someone who does — and who will actually respond.</p>
-      <p class="hero-name" style="font-family:var(--serif-display);font-size:1.1rem;color:var(--ink-deep);font-weight:600;margin-top:22px;">I am Xitij Kaushik</p>
-      <p class="hero-creds smallcaps">Enrollment No. UK/429/13 · High Court Uttarakhand · 13 years at the bar · Dubai</p>
-      <div class="hero-ctas">
-        <a class="btn btn-rust" href="#contact">Tell me your situation</a>
-        <a class="btn btn-ghost" href="#how">How it works</a>
-      </div>
-    </div>
-    <div class="portrait" role="img" aria-label="Xitij Kaushik, Advocate">
-      <img src="portrait.jpg" alt="Xitij Kaushik, Advocate" style="width:100%;height:100%;object-fit:cover;border-radius:2px;">
-    </div>
-  </div>
+<section class="side" id="practice" aria-label="Matters before the High Court"><div class="pin"><div class="track">
+<div class="intro"><h2>Matters before the High Court</h2><p>Seven kinds of case I take in the High Court of Uttarakhand.</p></div>
+<article class="m a"><div class="win"><h3>Writ petitions</h3></div><div class="txt"><p>Where an authority has acted without power, unfairly, or not at all.</p><p class="law">Constitution of India, Article 226</p><a href="/high-court/writ-petitions/">Read about writ petitions</a></div></article>
+<article class="m b"><div class="win"><h3>Anticipatory bail</h3></div><div class="txt"><p>For a person who fears arrest, and for an informant who opposes it.</p><p class="law">Bharatiya Nagarik Suraksha Sanhita 2023, s. 482</p><a href="/high-court/anticipatory-bail/">Read about anticipatory bail</a></div></article>
+<article class="m c"><div class="win"><h3>Quashing an FIR</h3></div><div class="txt"><p>Under the High Court’s inherent power, for the accused or for the informant.</p><p class="law">Bharatiya Nagarik Suraksha Sanhita 2023, s. 528</p><a href="/high-court/quashing-petitions/">Read about quashing an FIR</a></div></article>
+<article class="m a"><div class="win"><h3>Service matters</h3></div><div class="txt"><p>Appointment, seniority, discipline, dismissal and pension of public employees.</p><p class="law">Constitution of India, Articles 14, 16, 226 and 311</p><a href="/high-court/service-matters/">Read about service matters</a></div></article>
+<article class="m b"><div class="win"><h3>Land and title</h3></div><div class="txt"><p>Reading the chain of deeds against the revenue record.</p><p class="law">Transfer of Property Act 1882, s. 54</p><a href="/high-court/land-and-title/">Read about land and title</a></div></article>
+<article class="m c"><div class="win"><h3>Land fraud</h3></div><div class="txt"><p>Forged orders, powers of attorney and deeds, and the investigation into them.</p><p class="law">Bharatiya Nyaya Sanhita 2023, ss. 318, 336 to 340</p><a href="/high-court/land-fraud/">Read about land fraud</a></div></article>
+<article class="m a"><div class="win"><h3>RTI orders in writ</h3></div><div class="txt"><p>When both appeals under the RTI Act have ended in refusal.</p><p class="law">Right to Information Act 2005, ss. 7, 8, 10 and 19</p><a href="/high-court/information-commission-orders/">Read about RTI orders in writ</a></div></article>
+<div class="end"></div>
+</div></div></section>
+
+<section class="docs" id="documents">
+<figure class="hands"><img src="/assets/hands-b.webp" width="1380" height="1380" alt="" loading="lazy"></figure>
+<div><h2>Documents for India</h2><ul><li><a href="/services/power-of-attorney/"><b>Power of attorney</b><span>Authority for someone in India to sell, register, manage or appear for you.</span></a></li><li><a href="/services/property-documents/"><b>Property documents</b><span>Notices, plaints and applications when land or a house is occupied or disputed.</span></a></li><li><a href="/services/succession/"><b>Succession and inheritance</b><span>Wills, succession certificates, relinquishment and partition deeds.</span></a></li><li><a href="/services/rti/"><b>RTI applications</b><span>Land records, file notings and the reason a department has gone silent.</span></a></li><li><a href="/services/rera/"><b>RERA complaints</b><span>When the possession date has passed and the builder still has your money.</span></a></li><li><a href="/services/legal-notice/"><b>Legal notices</b><span>A dated, written demand, and the reply when one arrives against you.</span></a></li></ul></div>
 </section>
 
-<section class="monologue">
-  <div class="wrap">
-    <blockquote class="reveal">"It has been weeks. Nobody has responded. I don't even know if what I did was right."</blockquote>
-    <p class="reveal">Do you often think on these lines?</p>
-    <p class="note reveal">— because the system was never designed for someone who left</p>
-  </div>
+<section class="own" id="about">
+<div><h2>I practise at Nainital, with offices in Dubai, and travel across borders for cases.</h2><p>I was enrolled in 2013 and am in my fourteenth year at the bar.</p><a href="/about/">Enrolment, chamber and practice</a></div>
+<div class="seatcol"><figure class="seat"><img src="/assets/seated-b.webp" width="1280" height="1920" alt="Xitij Kaushik, seated" loading="lazy"></figure></div>
 </section>
 
-<section class="steps" id="how">
-  <div class="wrap">
-    <div class="steps-head reveal">
-      <span class="smallcaps">How it works</span>
-      <h2>Three steps. No office visit required.</h2>
-      <svg class="underline-draw" viewBox="0 0 120 10" aria-hidden="true"><path d="M3 6 C 30 2, 70 9, 117 5"/></svg>
-    </div>
-    <div class="step">
-      <div class="step-no" aria-hidden="true">1</div>
-      <div class="step-body">
-        <h3>Tell me what you have</h3>
-        <p>Send me the documents you hold — title deed, mutation record, sale agreement — whatever exists. I read them and tell you exactly what is missing or what needs to move next.</p>
-      </div>
-    </div>
-    <div class="step">
-      <div class="step-no" aria-hidden="true">2</div>
-      <div class="step-body">
-        <h3>I draft the document</h3>
-        <p>Within 48 hours, your document is drafted to High Court standard — a contract, application, complaint, or strategic brief tailored to your situation. Precise enough to resolve the matter. Solid enough to form the basis of any further action in India.</p>
-      </div>
-    </div>
-    <div class="step">
-      <div class="step-no" aria-hidden="true">3</div>
-      <div class="step-body">
-        <h3>You move the matter forward</h3>
-        <p>You receive the document. It is complete, precise, and ready for action. Present it to the relevant authority in India, or hand it to your POA, an affected relative, or any party in India who files on your behalf — it speaks for itself. No further briefing required. The matter moves forward.</p>
-      </div>
-    </div>
-  </div>
+<section class="offices" id="offices" aria-label="Offices and contact">
+<div class="row"><div><h3>Nainital</h3><p>Chamber No. 62, New Lawyers Chambers, High Court of Uttarakhand Compound</p></div><div><h3>Dehradun</h3><p>155 Kishan Nagar Chowk</p></div><div><h3>Dubai</h3><p><a href="tel:+971557353709">+971 55 735 3709</a><br>Phone and WhatsApp</p></div></div>
+<div class="call"><a class="n" href="tel:+919412998272">+91 94129 98272</a><span><a href="https://wa.me/919412998272">Write on WhatsApp</a><a href="mailto:vakeelstreet@gmail.com">Email</a></span></div>
+<footer><p>Xitij Kaushik<br>Advocate, High Court of Uttarakhand</p><p class="f">I practise Indian law only. I am not licensed as a legal practitioner in the United Arab Emirates and I give no advice on UAE law. This website gives general information. It is not an advertisement or an invitation to engage me, and reading it or writing to me does not make you my client.</p><p class="more"><a href="/high-court/engage-counsel/">Engaging counsel</a><a href="/find/">Find your document</a><a href="/dates/">Dates</a><a href="/faq/">Questions</a><a href="/chronicles/">Essays</a><a href="/card/">Visiting card</a><a href="/terms/">Terms</a><a href="/privacy/">Privacy</a><a href="/hi/" lang="hi" hreflang="hi">हिन्दी</a></p></footer>
 </section>
+</main>
 
-<section class="pricing" id="pricing">
-  <div class="wrap">
-    <div class="reveal">
-      <h2>Documentation drafted.<br>Delivered in 48 hours.</h2>
-      <svg class="underline-draw" viewBox="0 0 120 10" aria-hidden="true"><path d="M3 6 C 30 2, 70 9, 117 5"/></svg>
-    </div>
-    <div class="cards">
-      <div class="card reveal">
-        <h3>Document review</h3>
-        <p>I review what you hold and tell you exactly where things stand — what is missing, what needs to happen, and in what order.</p>
-      </div>
-      <div class="card reveal">
-        <h3>Single document draft</h3>
-        <p>One document drafted to High Court standard. 48-hour delivery. A complaint, representation, application, contract, strategic brief, or power of attorney.</p>
-      </div>
-      <div class="card reveal">
-        <h3>Full documentation set</h3>
-        <p>Multiple documents drafted together where the matter requires more than one instrument to move forward.</p>
-      </div>
-    </div>
-  </div>
-</section>
 
-<section class="proofstrip">
-  <div class="wrap row reveal">
-    <div>
-      <span class="smallcaps">Proof of work</span>
-      <h2>Read how I think before you write to me.</h2>
-    </div>
-    <a class="more" href="proof.html">Three published briefs →</a>
-  </div>
-</section>
-
-<section class="closing reveal" id="contact">
-  <div class="wrap">
-    <h2>Write to me. I respond — that is the entire point.</h2>
-    <div class="hero-ctas" style="justify-content:center;opacity:1;transform:none">
-      <a class="btn btn-rust" href="mailto:vakeelstreet@gmail.com">vakeelstreet@gmail.com</a>
-    </div>
-    <img class="sig-img" src="signature.png" alt="Xitij Kaushik signature">
-    <p class="sig-caption smallcaps">Xitij Kaushik · Advocate</p>
-  </div>
-</section>
-
-<footer>
-  <div class="wrap">
-    <div>
-      <div class="fname">Xitij Kaushik</div>
-      <div class="fmeta">Advocate · High Court Uttarakhand · Dubai</div>
-    </div>
-    <nav>
-      <a href="proof.html">Proof of work</a>
-      <a href="tos.html">Terms of service</a>
-      <a href="mailto:vakeelstreet@gmail.com">vakeelstreet@gmail.com</a>
-    </nav>
-    <div class="credit">Image: Magnific</div>
-  </div>
-</footer>
-</div>
-
-<script>
-(function(){
-  var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-  document.documentElement.classList.add('js');
-  if(!reduce){ requestAnimationFrame(function(){ document.body.classList.add('loaded'); }); }
-  else { document.body.classList.add('loaded'); }
-  var targets = document.querySelectorAll('.reveal, .step');
-  if(reduce || !('IntersectionObserver' in window)){
-    targets.forEach(function(t){ t.classList.add('inked'); });
-    return;
-  }
-  var io = new IntersectionObserver(function(entries){
-    entries.forEach(function(e){
-      if(e.isIntersecting){ e.target.classList.add('inked'); io.unobserve(e.target); }
-    });
-  },{ threshold:.18, rootMargin:'0px 0px -8% 0px' });
-  targets.forEach(function(t){ io.observe(t); });
-})();
-</script>
 </body>
 </html>
