@@ -25,10 +25,10 @@ function inner(y,vh){const room=$('.room'),sheet=$('.sheet')||$('.where'),hh=hea
 let queued=false;addEventListener('scroll',()=>{if(queued)return;queued=true;requestAnimationFrame(()=>{queued=false;place()})},{passive:true});
 /* keyboard: bring a panel into view when a link inside it is reached */
 track?.addEventListener('focusin',e=>{if(!go)return;const m=e.target.closest('.m');if(!m)return;pin.scrollLeft=0;scrollTo(0,side.offsetTop-head.offsetHeight+cl(m.offsetLeft-(W-m.offsetWidth)/2,0,run))});
-let nt;document.addEventListener('click',e=>{const m=$('.menu'),a=e.target.closest('a');if(m&&(!m.contains(e.target)||a))m.open=false;if(!a)return;const h=a.getAttribute('href');if(h[0]!=='#')return;const d=document.getElementById(h.slice(1));e.preventDefault();if(d){const y=h==='#top'?0:d.getBoundingClientRect().top+scrollY-(d===side?head.offsetHeight-1:h==='#offices'||h==='#built'?0:head.offsetHeight);return scrollTo({top:y,behavior:go?'smooth':'auto'})}});
+let nt;document.addEventListener('click',e=>{const m=$('.menu'),a=e.target.closest('a');if(m&&(!m.contains(e.target)||a))m.open=false;if(!a)return;const h=a.getAttribute('href');if(h[0]!=='#'||a.classList.contains('flip'))return;const d=document.getElementById(h.slice(1));e.preventDefault();if(d){const y=h==='#top'?0:d.getBoundingClientRect().top+scrollY-(d===side?head.offsetHeight-1:h==='#offices'||h==='#built'?0:head.offsetHeight);return scrollTo({top:y,behavior:go?'smooth':'auto'})}});
 let rs;addEventListener('resize',()=>{clearTimeout(rs);rs=setTimeout(measure,80)});addEventListener('load',measure);document.fonts?.ready.then(measure);
 measure();
-const jump=()=>{const d=location.hash.length>1&&document.getElementById(location.hash.slice(1));if(d)scrollTo(0,d.getBoundingClientRect().top+scrollY-head.offsetHeight+1)};addEventListener('load',()=>setTimeout(jump,60));
+const jump=()=>{const d=location.hash.length>1&&document.getElementById(location.hash.slice(1));if(d&&head)scrollTo(0,d.getBoundingClientRect().top+scrollY-head.offsetHeight+1)};addEventListener('load',()=>setTimeout(jump,60));
 window.__h={place,measure,get run(){return run}};
 }
 
@@ -60,9 +60,4 @@ const fill=()=>{const r=$('input[name=m]:checked',F);if(!r)return go(0);list($('
 for(const r of all('input[name=m]',F))r.addEventListener('click',e=>{if(e.detail)setTimeout(()=>go(1),180)});
 F.addEventListener('submit',e=>{e.preventDefault();if($('input[name=m]:checked',F))go(Math.min(2,at+1))});
 for(const b of all('.back',F))b.addEventListener('click',()=>go(at-1));go(0)}
-
-/* visiting card */
-const V=$('.vc');if(V){const n=$('#said');V.addEventListener('click',()=>V.setAttribute('aria-pressed',V.getAttribute('aria-pressed')!=='true'));
-$('#save').addEventListener('click',()=>{const v=['BEGIN:VCARD','VERSION:3.0','N:Kaushik;Xitij;;Adv.;','FN:Xitij Kaushik','TITLE:Advocate\\, High Court of Uttarakhand','ORG:Vakeel Street','TEL;TYPE=CELL,PREF:+919412998272','TEL;TYPE=CELL:+971557353709','EMAIL;TYPE=INTERNET:vakeelstreet@gmail.com','URL:https://vakeelstreet.com','ADR;TYPE=WORK:;;Chamber No. 62\\, New Lawyers Chambers\\, High Court of Uttarakhand Compound;Nainital;Uttarakhand;;India','ADR;TYPE=WORK:;;155 Kishan Nagar Chowk;Dehradun;Uttarakhand;;India','NOTE:Writ\\, criminal\\, service\\, land and title.','END:VCARD'].join('\r\n');const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([v],{type:'text/vcard;charset=utf-8'}));a.download='Xitij-Kaushik.vcf';document.body.append(a);a.click();a.remove();n.textContent='Contact file saved. Open it to add the contact.'});
-$('#share').addEventListener('click',()=>{const d={title:'Xitij Kaushik, Advocate',url:'https://vakeelstreet.com/card/'};if(navigator.share)navigator.share(d).catch(()=>{});else navigator.clipboard.writeText(d.url).then(()=>n.textContent='Link copied.')})}
 }

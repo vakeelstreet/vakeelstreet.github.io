@@ -313,18 +313,22 @@ html:not(.go) .calc+.calc{margin-top:90px}
 .facts{background:#fff;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2.35fr);gap:6vw;padding-top:clamp(80px,13vh,140px);padding-bottom:clamp(90px,14vh,150px)}
 .facts h2{font-size:clamp(32px,3vw,54px)}.facts .law{margin-top:0}.facts+.facts{padding-top:0}.facts .law a,.facts p a{color:var(--acc)}.facts .rel{margin-top:0}.facts dl.law div{grid-template-columns:minmax(0,1fr) minmax(0,2fr)}
 
-/* card */
-.cardpage{min-height:100svh;display:grid;place-content:center;justify-items:center;padding:40px 20px;color:var(--on);text-align:center}
-.vc{display:block;position:relative;width:min(620px,calc(100vw - 40px));aspect-ratio:1.7;border:0;background:none;padding:0;perspective:1600px;cursor:pointer;text-align:left}
-.face{position:absolute;inset:0;backface-visibility:hidden;transition:transform .8s cubic-bezier(.3,.1,.2,1);display:block}
-.front{background:radial-gradient(circle at 100% 0,#fff calc(var(--k) - .6px),transparent var(--k)) left bottom/var(--k) var(--k) no-repeat,linear-gradient(#fff 0 0) left top/100% calc(100% - var(--k) + 1px) no-repeat,linear-gradient(#fff 0 0) right bottom/calc(100% - var(--k) + 1px) 100% no-repeat;--k:min(170px,27vw);color:var(--ink)}
-.front b{position:absolute;left:7%;top:10%;font:400 min(78px,12.4vw)/.94 Didone,serif;letter-spacing:-.015em}.front span{position:absolute;right:6%;bottom:9%;font-size:min(18px,3.6vw);text-align:right;line-height:1.4}
-.back-f{background:#3b342d;color:#fff;transform:rotateY(180deg);display:grid;grid-template-columns:1fr 24%;gap:4%;padding:6% 6%;align-items:end}
-.back-f .det>span,.back-f .det>b{display:block;font-size:min(17px,3.05vw);line-height:1.45}.back-f .det>b{font:400 min(27px,5vw)/1.1 Didone,serif}.back-f .gap{margin-top:3%}.back-f strong{font:400 min(30px,5.2vw)/1.2 Didone,serif}
-.qr{width:100%;height:auto;color:#3b342d;background:#fff;padding:7%}
-.vc[aria-pressed=true] .front{transform:rotateY(-180deg)}.vc[aria-pressed=true] .back-f{transform:rotateY(0)}
-.cardpage .acts{justify-content:center}.cardpage .btn{background:#fff;color:var(--ink);border-color:#fff}.cardpage .btn.line{background:none;color:#fff}.cardpage .btn.line:hover{background:#ffffff1f}.cardpage p{margin-top:20px}
-@media (prefers-reduced-motion:reduce){.face{transition:none}}
+/* card: the code he holds up, and the card it opens */
+.cardpage{min-height:100svh}
+.vcard{background:var(--ground);min-height:100svh;display:flex;flex-direction:column}
+.vcard>img{width:100%;height:47svh;min-height:300px;max-height:118vw;flex:none;object-fit:cover;object-position:50% 16%;display:block}
+.vcard .in{background:#fff;border-radius:22vw 0 0 0;margin-top:-13vw;position:relative;padding:34px 24px 30px;flex:1 0 auto}
+.vcard h1{font-size:clamp(42px,13.6vw,60px);line-height:.98;white-space:nowrap;padding-left:9vw;margin-left:-.03em}.vcard .role{padding-left:9vw;margin-top:8px}
+.vcard .n{display:block;font:400 clamp(30px,9.4vw,41px)/1 Didone,serif;color:var(--acc);text-decoration:none;margin-top:26px;white-space:nowrap}
+.vcard .acts{display:grid;grid-template-columns:1.4fr 1fr;gap:10px;margin-top:20px}.vcard .btn{text-align:center;padding:15px 10px;font-size:19px}
+.vcard dl{margin:26px 0 0;border-bottom:1px solid var(--rule)}.vcard dl div{border-top:1px solid var(--rule);display:grid;grid-template-columns:5.4em 1fr;gap:12px;padding:13px 0;line-height:1.45}.vcard dt{color:var(--soft)}.vcard dd{margin:0;overflow-wrap:anywhere}.vcard dd a,.vcard .end a{color:var(--acc)}
+.vcard .end{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px 20px;margin-top:20px;max-width:none}.vcard .end a{white-space:nowrap;flex:none}
+.show{display:none;min-height:100svh;color:#fff;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:40px 24px 84px;gap:clamp(20px,3.6svh,34px);position:relative}
+.show .nm{font:400 clamp(48px,15.4vw,76px)/.94 Didone,serif;letter-spacing:-.015em}
+.tile{background:#fff;color:#1d1916;width:min(80vw,50svh,420px);border-radius:0 0 0 clamp(34px,10vw,52px);padding:3%}.qr{display:block;width:100%;height:auto}
+.show p{font-size:20px}.show .flip{position:absolute;bottom:max(24px,3svh);padding:8px 0}
+.show:target{display:flex}.show:target~.vcard{display:none}
+@media (min-width:801px){.cardpage{display:grid;grid-template-columns:420px 420px;justify-content:center;align-items:center;gap:7vw;padding:40px}.vcard{min-height:0;order:-1;display:flex!important}.vcard>img{height:330px;flex:none;object-position:50% 18%}.vcard .in{border-radius:96px 0 0 0;margin-top:-56px}.vcard h1,.vcard .role{padding-left:38px}.vcard h1{font-size:54px}.vcard .n{font-size:40px}.show,.show:target{display:flex;min-height:0;justify-content:center;gap:34px;padding:0}.tile{width:330px}.flip{display:none}}
 [lang=hi] h1,[lang=hi] h2,[lang=hi] b{font-family:Anek,sans-serif;font-weight:300;letter-spacing:0;line-height:1.25}
 [lang=hi] .index b{font-size:clamp(28px,3vw,54px)}
 
